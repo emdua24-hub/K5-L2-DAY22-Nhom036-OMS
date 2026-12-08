@@ -14,6 +14,7 @@ Người gán B của nhóm Nhom036, ca sáng (class-a).
 - Gán skeleton với ID 1–17 theo phía của ảnh (ID chẵn ở bên phải ảnh, ID lẻ ở bên trái ảnh). Điểm bị che được đánh `occluded` và không bị đẩy lên `visible`. `seat` của mỗi skeleton trùng với box `person` cùng ảnh.
 - Kiểm chéo: bản gán độc lập lần 2 trên `wa11`, `wa13`, `wa15` dùng để reviewer đối chiếu với bản sửa prelabel của Nguyễn Quốc Việt. _[Bổ sung: các điểm bất đồng giữa hai bản, nếu có.]_
 - Ca đã giải quyết, pose `d22_wa09.jpg`: reviewer phát hiện skeleton có `seat` không khớp với box `person`. Tôi đã đổi `seat` của skeleton sang S5 cho trùng với box. Người này chỉ có 5/17 điểm visible và chỉ thấy một tai, nên checker báo `R_SCOPE` (`UNCERTAIN_SCOPE`, mức REVIEW). Theo guideline, ca có mốc đầu nhưng dưới 6 điểm visible do người phụ trách quyết định. Nhóm quyết định giữ skeleton, không thêm điểm giả để vượt ngưỡng, giữ nguyên box OMS và ghi lý do vào review log.
+- Ca đã giải quyết, belt của trẻ ngồi ghế trẻ em: lúc đầu tôi gán `belt=not_fastened` cho trẻ ngồi ghế trẻ em trên `d22_wa08.jpg` (OMS ảnh trống, job 42) và `d22_wa15.jpg` (task gán độc lập lần 2). Sau đó nhóm chốt quy ước: với trẻ ngồi ghế trẻ em thì `belt=unknown`, theo nguyên tắc của guideline là thiếu bằng chứng thì chọn `unknown`. Tôi đã sửa belt sang `unknown` trong CVAT. Trưởng nhóm sẽ đối chiếu thay đổi này giữa bản before và after khi review.
 
 ## Bằng chứng
 
