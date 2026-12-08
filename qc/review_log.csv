@@ -1,0 +1,3 @@
+image,issue,status,reason,reviewer
+d22_wa09.jpg,Pose skeleton gan sai seat (khong khop box person),fixed,Doi seat skeleton sang S5 cho trung box person S5,Pham Huynh
+d22_wa09.jpg,R_SCOPE: skeleton chi co 5/17 diem visible va 1 tai (UNCERTAIN_SCOPE),ignored,Giu skeleton vi co moc dau (tai) visible; nguoi bi che mot phan nen khong du 6 diem visible; khong them diem gia; box OMS giu nguyen,Pham Huynh
